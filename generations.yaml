@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE"
+
+generations:
+  - name: "First Generation (W166)"
+    start_year: 2016
+    end_year: 2019
+    description: "The renamed third-generation M-Class (W166), with the GLE Coupé (C292). Gasoline V6 and V8, diesel and the GLE 500 e plug-in hybrid."
+  - name: "Second Generation (V167)"
+    start_year: 2019
+    end_year: null
+    description: "On the MHA platform with the MBUX interior. The GLE 450 adds a 48 V EQ Boost starter-generator to its inline-six; a plug-in hybrid and AMG versions followed."
