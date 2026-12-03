@@ -1,0 +1,12 @@
+command_id: DB33.014A
+test_cases:
+- expected_values:
+    APP_E: 5.88235
+  response: |-
+    18DAF15903414A0F
+    18DAF15803414A0F
+- expected_values:
+    APP_E: 9.80392
+  response: |-
+    18DAF15903414A19
+    18DAF15803414A19

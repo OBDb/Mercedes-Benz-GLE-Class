@@ -1,0 +1,17 @@
+command_id: DB33.0146
+test_cases:
+- expected_values:
+    AAT: 1
+  response: 18DAF15803414629
+- expected_values:
+    AAT: 2
+  response: 18DAF1580341462A
+- expected_values:
+    AAT: 6
+  response: 18DAF1580341462E
+- expected_values:
+    AAT: 7
+  response: 18DAF1580341462F
+- expected_values:
+    AAT: 11
+  response: 18DAF15803414633

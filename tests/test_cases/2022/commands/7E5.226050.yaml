@@ -1,0 +1,14 @@
+command_id: 7E5.226050
+test_cases:
+- expected_values:
+    GLE_HV_SOC: 41
+  response: 7ED056260501004
+- expected_values:
+    GLE_HV_SOC: 64
+  response: 7ED056260501900
+- expected_values:
+    GLE_HV_SOC: 87
+  response: 7ED0562605021FC
+- expected_values:
+    GLE_HV_SOC: 90.5
+  response: 7ED05626050235A

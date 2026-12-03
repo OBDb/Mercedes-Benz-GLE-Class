@@ -1,0 +1,10 @@
+command_id: DB33.0134
+test_cases:
+- expected_values:
+    LAMBDA11_CURRENT: 0.99899
+    O2S11_CURRENT: -0.01172
+  response: 18DAF1580641347FDF7FFD
+- expected_values:
+    LAMBDA11_CURRENT: 1.00021
+    O2S11_CURRENT: -0.01172
+  response: 18DAF15806413480077FFD

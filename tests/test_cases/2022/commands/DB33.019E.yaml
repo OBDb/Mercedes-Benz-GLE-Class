@@ -1,0 +1,8 @@
+command_id: DB33.019E
+test_cases:
+- expected_values:
+    EXH_RATE: 11.8
+  response: 18DAF15804419E003B
+- expected_values:
+    EXH_RATE: 158.2
+  response: 18DAF15804419E0317

@@ -1,0 +1,11 @@
+command_id: 7E5.222005
+test_cases:
+- expected_values:
+    GLE_AUX_V: 12.39137
+  response: 7ED046220057A
+- expected_values:
+    GLE_AUX_V: 14.72745
+  response: 7ED0462200591
+- expected_values:
+    GLE_AUX_V: 14.82902
+  response: 7ED0462200592
