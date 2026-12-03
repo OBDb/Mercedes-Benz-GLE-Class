@@ -1,0 +1,8 @@
+command_id: DB33.011F
+test_cases:
+- expected_values:
+    RUNTM: 578
+  response: 18DAF15804411F0242
+- expected_values:
+    RUNTM: 628
+  response: 18DAF15804411F0274

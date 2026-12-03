@@ -1,0 +1,5 @@
+command_id: 7E5.226071
+test_cases:
+- expected_values:
+    GLE_7E5_6071_RAW: 4000
+  response: 7ED056260710FA0

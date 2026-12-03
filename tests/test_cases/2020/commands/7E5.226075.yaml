@@ -1,0 +1,5 @@
+command_id: 7E5.226075
+test_cases:
+- expected_values:
+    GLE_48V_V: 0
+  response: 7ED056260750000
