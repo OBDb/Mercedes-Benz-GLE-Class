@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.222030
+test_cases:
+- expected_values:
+    GLE_FUEL_TANK_LEVEL: 33.2783
+  response: 7E805622030014D
+- expected_values:
+    GLE_FUEL_TANK_LEVEL: 33.37823
+  response: 7E805622030014E
+- expected_values:
+    GLE_FUEL_TANK_LEVEL: 33.47817
+  response: 7E805622030014F
+- expected_values:
+    GLE_FUEL_TANK_LEVEL: 33.77797
+  response: '7E8056220300152'
+- expected_values:
+    GLE_FUEL_TANK_LEVEL: 34.17771
+  response: '7E8056220300156'
+- expected_values:
+    GLE_FUEL_TANK_LEVEL: 34.27764
+  response: '7E8056220300157'
+- expected_values:
+    GLE_FUEL_TANK_LEVEL: 34.47751
+  response: '7E8056220300159'
+- expected_values:
+    GLE_FUEL_TANK_LEVEL: 34.57745
+  response: 7E805622030015A
