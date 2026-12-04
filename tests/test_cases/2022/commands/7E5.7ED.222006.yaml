@@ -1,0 +1,20 @@
+command_id: 7E5.7ED.222006
+test_cases:
+- expected_values:
+    GLE_KLEMME_87_FEEDBACK: 12.42172
+  response: 7ED05622006027C
+- expected_values:
+    GLE_KLEMME_87_FEEDBACK: 14.72637
+  response: 7ED0562200602F2
+- expected_values:
+    GLE_KLEMME_87_FEEDBACK: 14.7459
+  response: 7ED0562200602F3
+- expected_values:
+    GLE_KLEMME_87_FEEDBACK: 14.82403
+  response: 7ED0562200602F7
+- expected_values:
+    GLE_KLEMME_87_FEEDBACK: 14.84356
+  response: 7ED0562200602F8
+- expected_values:
+    GLE_KLEMME_87_FEEDBACK: 14.86309
+  response: 7ED0562200602F9

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222071
+test_cases:
+- expected_values:
+    GLE_FUEL_RAIL_P: 19770.8622
+  response: 7E8056220719A80
+- expected_values:
+    GLE_FUEL_RAIL_P: 19956.81387
+  response: 7E8056220719BF4
+- expected_values:
+    GLE_FUEL_RAIL_P: 19964.81179
+  response: 7E8056220719C04
+- expected_values:
+    GLE_FUEL_RAIL_P: 20604.64552
+  response: 7E805622071A104

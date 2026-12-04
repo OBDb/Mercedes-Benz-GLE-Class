@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222095
+test_cases:
+- expected_values:
+    GLE_EOT: -51.3
+  response: 7E80562209502EE
+- expected_values:
+    GLE_EOT: -51.3
+  response: 7E80562209502FE
+- expected_values:
+    GLE_EOT: -49.95
+  response: '7E8056220950305'
